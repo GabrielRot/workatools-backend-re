@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: workatools
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/workatools
+    username: "workatools_adm"
+    password: "h34rtDB#00"
+    driver-class-name: org.postgresql.Driver
+  profiles:
+    active: dev
+
+api:
+  prefix: /api/v1
+  face-service-endpoint: http://localhost:5000/api/v1
+
+jwt:
+  secret: 8f25913ad0c9e8450acc6bb52b05c911
+
+server:
+  address: 0.0.0.0
+  port: 8080
